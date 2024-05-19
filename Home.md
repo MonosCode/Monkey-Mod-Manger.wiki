@@ -1,0 +1,2 @@
+Monkey Mod Manager (MMM) is a versatile and user-friendly application designed to facilitate the installation, management, and updating of mods for various games. Created for **Gorilla Tag**, its functionality has expanded over time to support a range of games and mods, making it an essential tool for the modding community.
+****
